@@ -14,7 +14,7 @@ metadata:
 spec:
   type: library
   owner: group:default/integration-engineering
-  system: revenue-cloud
+  system: integration-studio
   lifecycle: experimental
   dependsOn:
     - component:default/integrations-node-sdk
